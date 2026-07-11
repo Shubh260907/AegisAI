@@ -1,0 +1,6 @@
+{
+  "name": "AegisAI",
+  "description": "The AI Identity & Intent Firewall for Autonomous Banking. Verifying AI assistant intent alignment, trust scoring, and real-time security scanning for banking transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
